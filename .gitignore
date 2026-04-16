@@ -1,0 +1,17 @@
+# VS 缓存
+.vs/
+*.ipch
+*.obj
+*.pdb
+*.user
+*.aps
+*.sdf
+*.suo
+
+# 抓包生成的日志
+*.csv
+*.log
+./resource/
+
+# 系统文件
+.DS_Store
